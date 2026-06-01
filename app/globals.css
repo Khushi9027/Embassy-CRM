@@ -1,0 +1,13 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom theme variables */
+:root {
+  --color-heritageCrimson: #8B1A1A;
+  --color-estateGold: #C9A84C;
+  --color-inkBlack: #1A1A1A;
+  --color-ivoryParchment: #FAF7F2;
+  --color-coolGrey: #E5E5E5;
+  --color-pureWhite: #FFFFFF;
+}
